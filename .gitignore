@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Generated CV PDFs (npm run cv:pdf) — contain contact details
+/cv

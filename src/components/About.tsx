@@ -300,8 +300,8 @@ export default function About() {
               },
               {
                 label: t('Phone'),
-                value: '+48 576-721-998',
-                href: 'tel:+48576721998',
+                value: profile.phone,
+                href: `tel:${profile.phone.replace(/[^+\d]/g, '')}`,
               },
             ].map((item) => (
               <div key={item.label}>

@@ -1,14 +1,6 @@
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
-
-interface Language {
-  nameKey: string;
-  level: string;
-  proficiency: number;
-  flag: string;
-  cefrDesc: string;
-  accent: string;
-}
+import { languages } from '../data/cv';
 
 const CEFR_LABELS: Record<string, string> = {
   A1: 'Beginner',
@@ -18,25 +10,6 @@ const CEFR_LABELS: Record<string, string> = {
   C1: 'Advanced',
   C2: 'Mastery',
 };
-
-const languages: Language[] = [
-  {
-    nameKey: 'Polish',
-    level: 'Native',
-    proficiency: 100,
-    flag: '🇵🇱',
-    cefrDesc: 'C2 — Native Speaker',
-    accent: '#ef4444',
-  },
-  {
-    nameKey: 'English',
-    level: 'B2',
-    proficiency: 72,
-    flag: '🇬🇧',
-    cefrDesc: 'B2 — Upper Intermediate',
-    accent: '#3b82f6',
-  },
-];
 
 function CircleProgress({
   value,

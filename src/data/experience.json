@@ -1,0 +1,103 @@
+[
+  {
+    "periodKey": "exp.period7",
+    "title": "Founder · Full Stack Developer & DevOps Engineer",
+    "company": "CodeTronic sp. z o.o.",
+    "descriptionKey": "exp.desc7",
+    "tags": [
+      "Laravel",
+      "Livewire",
+      "Pest",
+      "Horizon",
+      "PostgreSQL",
+      "NestJS",
+      "Next.js",
+      "React Native",
+      "MCP",
+      "Terraform",
+      "Ansible",
+      "Proxmox"
+    ],
+    "current": true,
+    "accent": "#06b6d4"
+  },
+  {
+    "periodKey": "exp.period1",
+    "title": "Full Stack Developer & DevOps Engineer",
+    "company": "Kuchnia Vikinga",
+    "descriptionKey": "exp.desc1",
+    "tags": [
+      "Laravel",
+      "Livewire",
+      "Inertia.js",
+      "React",
+      "Vue.js",
+      "Filament",
+      "PostgreSQL",
+      "Pest",
+      "Docker",
+      "Proxmox",
+      "AWS",
+      "CI/CD",
+      "Tailwind CSS"
+    ],
+    "current": true,
+    "accent": "#3b82f6"
+  },
+  {
+    "periodKey": "exp.period2",
+    "title": "Founder · Full Stack Developer & DevOps Engineer",
+    "company": "DMservice sp. z o.o.",
+    "descriptionKey": "exp.desc2",
+    "tags": ["PrestaShop", "Linux", "Docker", "Proxmox", "AWS"],
+    "current": true,
+    "accent": "#8b5cf6"
+  },
+  {
+    "periodKey": "exp.period3",
+    "title": "Full Stack Developer",
+    "company": "MyBit Poland sp. z o.o.",
+    "descriptionKey": "exp.desc3",
+    "tags": [
+      "Laravel",
+      "Vue.js",
+      "React",
+      "Livewire",
+      "Inertia.js",
+      "Tailwind CSS"
+    ],
+    "accent": "#10b981"
+  },
+  {
+    "periodKey": "exp.period4",
+    "title": "Full Stack Developer",
+    "company": "Amsterdam Standard sp. z o.o. (d. HighSolutions)",
+    "descriptionKey": "exp.desc4",
+    "tags": ["Laravel", "Vue.js", "React", "Inertia.js", "Bootstrap"],
+    "accent": "#f59e0b"
+  },
+  {
+    "periodKey": "exp.period5",
+    "title": "Full Stack Developer",
+    "company": "HighSolutions sp. z o.o.",
+    "descriptionKey": "exp.desc5",
+    "tags": ["Laravel", "Vue.js", "Livewire", "Tailwind CSS"],
+    "accent": "#ec4899"
+  },
+  {
+    "periodKey": "exp.period6",
+    "title": "Full Stack Developer & Founder",
+    "company": "Blue-NET",
+    "descriptionKey": "exp.desc6",
+    "tags": ["PrestaShop", "WordPress", "CodeIgniter", "Yii", "Laravel"],
+    "accent": "#6366f1"
+  },
+  {
+    "periodKey": "exp.period8",
+    "title": "Web Developer",
+    "company": "Freelance",
+    "descriptionKey": "exp.desc8",
+    "tags": ["PHP", "HTML", "CSS", "MySQL", "phpBB"],
+    "accent": "#64748b"
+  }
+]

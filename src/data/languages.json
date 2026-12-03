@@ -1,0 +1,18 @@
+[
+  {
+    "nameKey": "Polish",
+    "level": "Native",
+    "proficiency": 100,
+    "flag": "🇵🇱",
+    "cefrDesc": "C2 — Native Speaker",
+    "accent": "#ef4444"
+  },
+  {
+    "nameKey": "English",
+    "level": "B2",
+    "proficiency": 72,
+    "flag": "🇬🇧",
+    "cefrDesc": "B2 — Upper Intermediate",
+    "accent": "#3b82f6"
+  }
+]

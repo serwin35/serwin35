@@ -1,89 +1,6 @@
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
-
-interface Project {
-  title: string;
-  descriptionKey: string;
-  projectUrl: string;
-  tags: string[];
-  status: 'live' | 'private' | 'wip';
-  gradient: string;
-}
-
-const projects: Project[] = [
-  {
-    title: 'SklepStrazacki.pl',
-    descriptionKey: 'portfolio.desc1',
-    projectUrl: 'https://sklepstrazacki.pl',
-    tags: ['PrestaShop', 'PHP', 'CSS'],
-    status: 'live',
-    gradient: 'from-blue-500/10 to-cyan-500/5',
-  },
-  {
-    title: 'WF-Chart CRM/ERP',
-    descriptionKey: 'portfolio.desc2',
-    projectUrl: 'http://wolffire.pl',
-    tags: ['Laravel', 'Livewire', 'Flux UI', 'Tailwind CSS'],
-    status: 'live',
-    gradient: 'from-violet-500/10 to-purple-500/5',
-  },
-  {
-    title: 'Nexo Sfera API',
-    descriptionKey: 'portfolio.desc7',
-    projectUrl: 'https://github.com/serwin35/nexo-sfera-api',
-    tags: ['.NET 8', 'C#', 'REST API', 'InsERT Nexo'],
-    status: 'live',
-    gradient: 'from-indigo-500/10 to-blue-500/5',
-  },
-  {
-    title: 'Agents Office',
-    descriptionKey: 'portfolio.desc8',
-    projectUrl: 'https://github.com/serwin35/agents-offices',
-    tags: ['AI Agents', 'Node.js', 'Orchestration', 'Dashboard'],
-    status: 'live',
-    gradient: 'from-orange-500/10 to-red-500/5',
-  },
-  {
-    title: 'Usage Stick',
-    descriptionKey: 'portfolio.desc9',
-    projectUrl: 'https://github.com/serwin35/usage-stick',
-    tags: ['ESP32', 'C++', 'Claude', 'Codex'],
-    status: 'live',
-    gradient: 'from-teal-500/10 to-cyan-500/5',
-  },
-  {
-    title: 'Blue-NET',
-    descriptionKey: 'portfolio.desc3',
-    projectUrl: 'http://blue-net.pl',
-    tags: ['Web Dev', 'Hosting', 'WordPress'],
-    status: 'live',
-    gradient: 'from-emerald-500/10 to-teal-500/5',
-  },
-  {
-    title: 'DevOps Handbook',
-    descriptionKey: 'portfolio.desc4',
-    projectUrl: 'https://github.com/serwin35/devops-handbook',
-    tags: ['TypeScript', 'Docker', 'DevOps', 'CI/CD'],
-    status: 'wip',
-    gradient: 'from-amber-500/10 to-orange-500/5',
-  },
-  {
-    title: 'Docker Laravel',
-    descriptionKey: 'portfolio.desc5',
-    projectUrl: 'https://github.com/serwin35/docker-laravel',
-    tags: ['Docker', 'Laravel', 'Nginx', 'PHP'],
-    status: 'live',
-    gradient: 'from-sky-500/10 to-blue-500/5',
-  },
-  {
-    title: 'Daybreak',
-    descriptionKey: 'portfolio.desc6',
-    projectUrl: 'https://github.com/serwin35/daybreak',
-    tags: ['PHP', 'Timesheets', 'SaaS'],
-    status: 'private',
-    gradient: 'from-pink-500/10 to-rose-500/5',
-  },
-];
+import { projects } from '../data/cv';
 
 const statusConfig = {
   live: {
@@ -208,29 +125,31 @@ export default function Portfolio() {
                   ))}
                 </div>
 
-                {/* Link */}
-                <a
-                  href={project.projectUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-sm font-semibold transition-all duration-200 group/link"
-                  style={{ color: 'var(--color-accent)' }}
-                >
-                  {t('View project')}
-                  <svg
-                    className="w-3.5 h-3.5 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5 transition-transform duration-150"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    strokeWidth={2}
+                {/* Link — projects without a public URL show no link */}
+                {project.projectUrl && (
+                  <a
+                    href={project.projectUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold transition-all duration-200 group/link"
+                    style={{ color: 'var(--color-accent)' }}
                   >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"
-                    />
-                  </svg>
-                </a>
+                    {t('View project')}
+                    <svg
+                      className="w-3.5 h-3.5 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5 transition-transform duration-150"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      strokeWidth={2}
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"
+                      />
+                    </svg>
+                  </a>
+                )}
               </div>
             </motion.div>
           );

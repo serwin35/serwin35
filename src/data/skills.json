@@ -1,0 +1,351 @@
+[
+  {
+    "nameKey": "Programming languages",
+    "icon": "{ }",
+    "accentColor": "#3b82f6",
+    "skills": [
+      {
+        "name": "PHP",
+        "weight": "primary"
+      },
+      {
+        "name": "JavaScript",
+        "weight": "primary"
+      },
+      {
+        "name": "TypeScript",
+        "weight": "secondary"
+      },
+      {
+        "name": "Python",
+        "weight": "tertiary"
+      },
+      {
+        "name": "C#",
+        "weight": "tertiary"
+      },
+      {
+        "name": "C++",
+        "weight": "tertiary"
+      },
+      {
+        "name": "HTML / CSS",
+        "weight": "primary"
+      }
+    ]
+  },
+  {
+    "nameKey": "Framework PHP",
+    "icon": "🐘",
+    "accentColor": "#8b5cf6",
+    "skills": [
+      {
+        "name": "Laravel",
+        "weight": "primary"
+      },
+      {
+        "name": "Livewire",
+        "weight": "primary"
+      },
+      {
+        "name": "Flux UI",
+        "weight": "secondary"
+      },
+      {
+        "name": "Filament",
+        "weight": "secondary"
+      },
+      {
+        "name": "Laravel Horizon",
+        "weight": "secondary"
+      },
+      {
+        "name": "CodeIgniter",
+        "weight": "secondary"
+      },
+      {
+        "name": "Symfony",
+        "weight": "tertiary"
+      },
+      {
+        "name": "Yii",
+        "weight": "tertiary"
+      }
+    ]
+  },
+  {
+    "nameKey": "Framework JavaScript",
+    "icon": "⚡",
+    "accentColor": "#f59e0b",
+    "skills": [
+      {
+        "name": "Vue.js",
+        "weight": "primary"
+      },
+      {
+        "name": "React",
+        "weight": "primary"
+      },
+      {
+        "name": "Inertia.js",
+        "weight": "primary"
+      },
+      {
+        "name": "Next.js",
+        "weight": "secondary"
+      },
+      {
+        "name": "Alpine.js",
+        "weight": "secondary"
+      },
+      {
+        "name": "jQuery / AJAX",
+        "weight": "secondary"
+      },
+      {
+        "name": "NestJS",
+        "weight": "tertiary"
+      },
+      {
+        "name": "React Native / Expo",
+        "weight": "tertiary"
+      }
+    ]
+  },
+  {
+    "nameKey": "Framework CSS",
+    "icon": "🎨",
+    "accentColor": "#06b6d4",
+    "skills": [
+      {
+        "name": "Tailwind CSS",
+        "weight": "primary"
+      },
+      {
+        "name": "Bootstrap",
+        "weight": "secondary"
+      },
+      {
+        "name": "Sass / SCSS",
+        "weight": "secondary"
+      }
+    ]
+  },
+  {
+    "nameKey": "Databases",
+    "icon": "🗄️",
+    "accentColor": "#10b981",
+    "skills": [
+      {
+        "name": "MySQL",
+        "weight": "primary"
+      },
+      {
+        "name": "PostgreSQL",
+        "weight": "primary"
+      },
+      {
+        "name": "SQLite",
+        "weight": "secondary"
+      },
+      {
+        "name": "Redis",
+        "weight": "secondary"
+      },
+      {
+        "name": "MSSQL",
+        "weight": "tertiary"
+      }
+    ]
+  },
+  {
+    "nameKey": "Testing and quality",
+    "icon": "✓",
+    "accentColor": "#22c55e",
+    "skills": [
+      {
+        "name": "Pest",
+        "weight": "primary"
+      },
+      {
+        "name": "PHPUnit",
+        "weight": "secondary"
+      },
+      {
+        "name": "Larastan / PHPStan",
+        "weight": "secondary"
+      },
+      {
+        "name": "Laravel Pint",
+        "weight": "secondary"
+      }
+    ]
+  },
+  {
+    "nameKey": "DevOps and Systems",
+    "icon": "🛠️",
+    "accentColor": "#ec4899",
+    "skills": [
+      {
+        "name": "Docker",
+        "weight": "primary"
+      },
+      {
+        "name": "Linux",
+        "weight": "primary"
+      },
+      {
+        "name": "Git",
+        "weight": "primary"
+      },
+      {
+        "name": "CI/CD",
+        "weight": "primary"
+      },
+      {
+        "name": "GitHub Actions",
+        "weight": "secondary"
+      },
+      {
+        "name": "Proxmox VE",
+        "weight": "secondary"
+      },
+      {
+        "name": "Terraform",
+        "weight": "secondary"
+      },
+      {
+        "name": "Ansible",
+        "weight": "secondary"
+      },
+      {
+        "name": "Nginx",
+        "weight": "secondary"
+      },
+      {
+        "name": "Cloudflare",
+        "weight": "secondary"
+      },
+      {
+        "name": "Sentry",
+        "weight": "secondary"
+      }
+    ]
+  },
+  {
+    "nameKey": "Cloud AWS",
+    "icon": "☁️",
+    "accentColor": "#f97316",
+    "skills": [
+      {
+        "name": "EC2",
+        "weight": "secondary"
+      },
+      {
+        "name": "S3",
+        "weight": "secondary"
+      },
+      {
+        "name": "RDS",
+        "weight": "secondary"
+      },
+      {
+        "name": "Route 53",
+        "weight": "secondary"
+      },
+      {
+        "name": "CloudFront",
+        "weight": "tertiary"
+      },
+      {
+        "name": "ECS",
+        "weight": "tertiary"
+      }
+    ]
+  },
+  {
+    "nameKey": "AI engineering",
+    "icon": "🤖",
+    "accentColor": "#a855f7",
+    "skills": [
+      {
+        "name": "Claude Code",
+        "weight": "primary"
+      },
+      {
+        "name": "Multi-agent workflows",
+        "weight": "secondary"
+      },
+      {
+        "name": "MCP servers",
+        "weight": "secondary"
+      },
+      {
+        "name": "Laravel Boost",
+        "weight": "secondary"
+      }
+    ]
+  },
+  {
+    "nameKey": "Tools and others",
+    "icon": "🔧",
+    "accentColor": "#6366f1",
+    "skills": [
+      {
+        "name": "n8n",
+        "weight": "secondary"
+      },
+      {
+        "name": "Jira",
+        "weight": "secondary"
+      },
+      {
+        "name": "ClickUp",
+        "weight": "secondary"
+      },
+      {
+        "name": "Postman",
+        "weight": "secondary"
+      },
+      {
+        "name": "Node-RED",
+        "weight": "tertiary"
+      },
+      {
+        "name": "Figma",
+        "weight": "tertiary"
+      },
+      {
+        "name": ".NET 8",
+        "weight": "tertiary"
+      },
+      {
+        "name": "PlatformIO / ESP32",
+        "weight": "tertiary"
+      }
+    ]
+  },
+  {
+    "nameKey": "Additional",
+    "icon": "🛒",
+    "accentColor": "#64748b",
+    "skills": [
+      {
+        "name": "PrestaShop",
+        "weight": "primary"
+      },
+      {
+        "name": "WordPress",
+        "weight": "secondary"
+      },
+      {
+        "name": "WooCommerce",
+        "weight": "secondary"
+      },
+      {
+        "name": "Payload CMS",
+        "weight": "tertiary"
+      }
+    ]
+  }
+]
