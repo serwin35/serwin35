@@ -14,23 +14,23 @@
     .meta { fill: #6e7681; font: 400 10px system-ui, sans-serif; }
   </style>
   <text x="24" y="32" class="title">Most used languages</text>
-<clipPath id="bar"><rect x="24" y="50" width="447" height="10" rx="5"/></clipPath><g clip-path="url(#bar)"><rect x="24.0" y="50" width="232.9" height="10" fill="#7355dd"/>
-<rect x="256.9" y="50" width="111.8" height="10" fill="#3178c6"/>
-<rect x="368.6" y="50" width="65.3" height="10" fill="#f1e05a"/>
-<rect x="433.9" y="50" width="16.5" height="10" fill="#f34b7d"/>
-<rect x="450.4" y="50" width="12.1" height="10" fill="#89e051"/>
-<rect x="462.5" y="50" width="8.5" height="10" fill="#a52a22"/></g>
+<clipPath id="bar"><rect x="24" y="50" width="447" height="10" rx="5"/></clipPath><g clip-path="url(#bar)"><rect x="24.0" y="50" width="283.0" height="10" fill="#7355dd"/>
+<rect x="307.0" y="50" width="85.4" height="10" fill="#3178c6"/>
+<rect x="392.3" y="50" width="50.1" height="10" fill="#f1e05a"/>
+<rect x="442.4" y="50" width="12.5" height="10" fill="#f34b7d"/>
+<rect x="454.9" y="50" width="9.4" height="10" fill="#89e051"/>
+<rect x="464.3" y="50" width="6.7" height="10" fill="#a52a22"/></g>
 <circle cx="29" cy="84" r="5" fill="#7355dd"/>
-      <text x="41" y="88" class="label">C# · 52.1%</text>
+      <text x="41" y="88" class="label">C# · 63.3%</text>
 <circle cx="254" cy="84" r="5" fill="#3178c6"/>
-      <text x="266" y="88" class="label">TypeScript · 25.0%</text>
+      <text x="266" y="88" class="label">TypeScript · 19.1%</text>
 <circle cx="29" cy="114" r="5" fill="#f1e05a"/>
-      <text x="41" y="118" class="label">JavaScript · 14.6%</text>
+      <text x="41" y="118" class="label">JavaScript · 11.2%</text>
 <circle cx="254" cy="114" r="5" fill="#f34b7d"/>
-      <text x="266" y="118" class="label">C++ · 3.7%</text>
+      <text x="266" y="118" class="label">C++ · 2.8%</text>
 <circle cx="29" cy="144" r="5" fill="#89e051"/>
-      <text x="41" y="148" class="label">Shell · 2.7%</text>
+      <text x="41" y="148" class="label">Shell · 2.1%</text>
 <circle cx="254" cy="144" r="5" fill="#a52a22"/>
-      <text x="266" y="148" class="label">Jinja · 1.9%</text>
+      <text x="266" y="148" class="label">Jinja · 1.5%</text>
 <text x="471" y="180" text-anchor="end" class="meta">public, owned, non-fork repositories</text>
 </svg>

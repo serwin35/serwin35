@@ -4,46 +4,46 @@
   "followers": 1,
   "totalStars": 15,
   "totalForks": 4,
-  "commits": 1626,
-  "pullRequests": 190,
-  "contributionsLastYear": 19692,
+  "commits": 1741,
+  "pullRequests": 233,
+  "contributionsLastYear": 21029,
   "topLanguages": [
     {
       "name": "C#",
       "color": "#7355dd",
-      "bytes": 3301303,
-      "percentage": 52.1
+      "bytes": 5236689,
+      "percentage": 63.3
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
       "bytes": 1579994,
-      "percentage": 25
+      "percentage": 19.1
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
       "bytes": 926456,
-      "percentage": 14.6
+      "percentage": 11.2
     },
     {
       "name": "C++",
       "color": "#f34b7d",
       "bytes": 233355,
-      "percentage": 3.7
+      "percentage": 2.8
     },
     {
       "name": "Shell",
       "color": "#89e051",
       "bytes": 169778,
-      "percentage": 2.7
+      "percentage": 2.1
     },
     {
       "name": "Jinja",
       "color": "#a52a22",
       "bytes": 120154,
-      "percentage": 1.9
+      "percentage": 1.5
     }
   ],
-  "updatedAt": "2026-12-07T16:55:55.855Z"
+  "updatedAt": "2026-12-14T22:28:03.862Z"
 }
