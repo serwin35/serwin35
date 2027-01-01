@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,50:FF4500,100:FF8C00&height=180&section=header&text=Mateusz%20Serwinowski&fontSize=36&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full%20Stack%20Developer%20%7C%20DevOps%20Engineer%20%7C%20Firefighter%20%F0%9F%9A%92&descAlignY=52&descSize=18" width="100%"/>
 
 <!-- Animated Typing -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF4500&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=100&lines=By+day+I+fight+fires+%F0%9F%94%A5+By+night+I+fight+bugs+%F0%9F%90%9B;18%2B+years+of+Full+Stack+%26+DevOps+experience+%F0%9F%9A%80;90%2B+projects+delivered+%E2%9A%A1;Building+%26+Deploying+with+Passion+%F0%9F%94%A5" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF4500&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=100&lines=By+day+I+fight+fires+%F0%9F%94%A5+By+night+I+fight+bugs+%F0%9F%90%9B;19%2B+years+of+Full+Stack+%26+DevOps+experience+%F0%9F%9A%80;90%2B+projects+delivered+%E2%9A%A1;Building+%26+Deploying+with+Passion+%F0%9F%94%A5" alt="Typing SVG" />
 
 <!-- Profile Views & Social Badges -->
 <p>
@@ -47,7 +47,7 @@
 class MateuszSerwinowski
 {
     public string $location = "Lodz, Poland 🇵🇱";
-    public int $yearsOfExperience = 18;
+    public int $yearsOfExperience = 19;
     public int $projectsDelivered = 90;
 
     public array $roles = [
@@ -74,7 +74,7 @@ class MateuszSerwinowski
 ### 🔥 Quick Facts
 
 - 👨‍🚒 **Volunteer Firefighter** at OSP Stara Lomnica
-- 🐘 **PHP** veteran — 18+ years (CodeIgniter → **Laravel**)
+- 🐘 **PHP** veteran — 19+ years (CodeIgniter → **Laravel**)
 - ⚡ **Vue.js** & **React** for modern front-ends
 - ☁️ **AWS** infrastructure (EC2, ECS, S3, RDS, CloudFront)
 - 🐳 **Docker**, **Proxmox VE** & CI/CD automation enthusiast
